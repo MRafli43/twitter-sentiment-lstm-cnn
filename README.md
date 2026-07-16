@@ -2,7 +2,7 @@
 
 Klasifikasi sentimen tweet (positif, netral, negatif) menggunakan dan membandingkan dua arsitektur deep learning — **LSTM** dan **CNN** — sebagai langkah awal menuju sistem deteksi konten negatif otomatis di platform Twitter/X.
 
-📄 **Full write-up:** [Case study di portofolio](https://mraflisampurna.vercel.app/projects/lstm)
+📄 **Full write-up:** [Case study di portofolio](https://mraflisampurna.vercel.app/projects/lstm-sentiment)
 📄 **Laporan lengkap:** [Laporan_LSTM_Sentiment_Analysis.docx](docs/Laporan_LSTM_Sentiment_Analysis.docx)
 
 <p align="center">
